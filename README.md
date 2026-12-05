@@ -27,7 +27,8 @@ Soal2/
             submit-loan-application.json
         openapi.yaml
     diagrams/
-        loan-application-sequence.mmd
+        loan_submit_sequence.mmd
+        loan_view_data_sequence.mmd
     docs/
         01_api_spec.md
         02_assumption_decisions.md
