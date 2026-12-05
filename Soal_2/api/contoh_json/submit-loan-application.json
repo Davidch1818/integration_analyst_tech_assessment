@@ -1,0 +1,8 @@
+{
+    "product_id": "PL-USER01-202612040001",
+    "requested_amount": 15000000,
+    "CCY": "IDR",
+    "tenor_months": 12,
+    "purpose": "HOUSE LOAN",
+    "disbursement_account_id": "123456789"
+}

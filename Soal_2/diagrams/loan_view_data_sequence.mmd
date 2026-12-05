@@ -1,0 +1,15 @@
+sequenceDiagram
+  autonumber
+  actor User as User
+  participant App as Mobile App
+  participant GW as API Gateway
+  participant Loan as Loan Application Service (CBS)
+  participant DB as Database
+
+  App->>GW: GET /v1/loan-applications/{applicationId}
+  GW->>Loan: Inquiry data + identitas requester
+  Loan->>DB: Ambil data pinjaman milik user
+  DB-->>Loan: Data pinjaman
+  Loan-->>GW: 200 OK + data pinjaman
+  GW-->>App: 200 OK + data pinjaman
+  App-->>User: Tampilkan detail data pinjaman

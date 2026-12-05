@@ -1,0 +1,11 @@
+{
+    "application_id": "3fa85f64-5717-4562-b3fc-2c963f66afa6",
+    "product_id": "PL-USER01-202612040001",
+    "requested_amount": 15000000,
+    "CCY": "IDR",
+    "tenor_months": 12,
+    "status": "CREDIT_ASSESSMENT",
+    "customer_message": "Pengajuan Anda sedang dalam proses penilaian kredit.",
+    "submitted_at": "2026-12-04 15:10:45",
+    "updated_at": "2026-12-06 10:45:02"
+}

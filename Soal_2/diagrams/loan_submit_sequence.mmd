@@ -1,0 +1,18 @@
+sequenceDiagram
+  autonumber
+  actor User as User
+  participant App as Mobile App
+  participant GW as API Gateway
+  participant Loan as Loan Application Service (CBS)
+  participant DB as Database
+
+  User->>App: Isi formulir dan submit
+  App->>GW: POST /v1/loan-applications\nBearer token + Idempotency-Key
+  GW->>GW: Validasi token, scope, rate limit
+  GW->>Loan: Forward request
+  Loan->>Loan: Validasi schema dan business rule
+  Loan->>DB: Simpan data
+  DB-->>Loan: Commit berhasil
+  Loan-->>GW: 202 Accepted + application_id
+  GW-->>App: 202 Accepted + status_url
+  App-->>User: Tampilkan pengajuan diterima
