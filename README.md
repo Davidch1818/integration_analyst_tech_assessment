@@ -41,6 +41,7 @@ Soal2/
 | [API Specification](Soal_2/docs/01_api_spec.md) | Detail dari API soal nomor 2 dengan detail berupa: Endpoint, header, request, response, status, dan error |
 | [Asumsi & Keputusan Desain](Soal_2/docs/02_assumption_decisions.md) | Asumsi eksplisit dan hal yang perlu dikonfirmasi |
 | [OpenAPI 3.1 YAML](Soal_2/api/openapi.yaml) | Desain API yang dapat dibuka di Swagger Editor |
-| [Sequence Diagram](Soal_2/diagrams/loan-application-sequence.mmd) | Diagram urutan request dan proses pengajuan pinjaman |
+| [Sequence Diagram Pengajuan Pinjaman](Soal_2/diagrams/loan_submit_sequence.mmd) | Diagram urutan request dan proses pengajuan pinjaman |
+| [Sequence Diagram Inquiry Pinjaman](Soal_2/diagrams/loan_view_data_sequence.mmd) | Diagram urutan request dan proses pengajuan pinjaman |
 
 File YAML ini adalah **dokumentasi API**, bukan implementasi backend yang sudah berjalan. Tidak ada server aplikasi atau database yang dibangun dalam repository ini.

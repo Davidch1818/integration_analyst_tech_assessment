@@ -6,6 +6,7 @@ sequenceDiagram
   participant Loan as Loan Application Service (CBS)
   participant DB as Database
 
+  User-->>App: Klik tombol cari data pinjaman
   App->>GW: GET /v1/loan-applications/{applicationId}
   GW->>Loan: Inquiry data + identitas requester
   Loan->>DB: Ambil data pinjaman milik user
